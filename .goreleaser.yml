@@ -26,6 +26,8 @@ brews:
   - repository:
       owner: prenansantana
       name: homebrew-tap
+    # O tap tem a pasta Formula/: fórmula na raiz é ignorada pelo brew
+    directory: Formula
     name: mgc-infra-costs
     homepage: "https://github.com/prenansantana/mgc-infra-costs"
     description: "Estimativa de custos de infraestrutura Magalu Cloud a partir de planos Terraform"
